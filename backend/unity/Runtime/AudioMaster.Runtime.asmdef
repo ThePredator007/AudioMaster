@@ -1,0 +1,5 @@
+{
+    "name": "AudioMaster.Runtime",
+    "rootNamespace": "AudioMaster",
+    "autoReferenced": true
+}

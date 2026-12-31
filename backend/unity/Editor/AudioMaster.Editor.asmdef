@@ -1,0 +1,7 @@
+{
+    "name": "AudioMaster.Editor",
+    "rootNamespace": "AudioMaster.EditorTools",
+    "references": ["AudioMaster.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

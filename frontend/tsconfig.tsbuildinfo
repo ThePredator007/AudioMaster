@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/audioplayer.ts","./src/main.tsx","./src/types.ts","./src/components/diagnosticspanel.tsx","./src/components/fxrack.tsx","./src/components/librarybrowser.tsx","./src/components/modals.tsx","./src/components/projectmodals.tsx"],"version":"5.9.3"}
